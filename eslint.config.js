@@ -10,7 +10,7 @@ const sharedIgnores = [
   '**/build/**',
   '**/coverage/**',
   '**/.next/**',
-  '**/generated/**'
+  '**/generated/**',
 ];
 
 export default [
@@ -21,7 +21,7 @@ export default [
     languageOptions: {
       ecmaVersion: 'latest',
       sourceType: 'module',
-      parserOptions: { ecmaFeatures: { jsx: true } }
+      parserOptions: { ecmaFeatures: { jsx: true } },
     },
     rules: {
       'no-unused-vars': ['warn', { argsIgnorePattern: '^_', varsIgnorePattern: '^[A-Z_]' }]
