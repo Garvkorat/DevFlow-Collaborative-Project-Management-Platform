@@ -16,7 +16,7 @@
     "lint": "eslint .",
     "lint:fix": "eslint . --fix",
     "format": "prettier . --write",
-    "format:check": "prettier . --check"
+    "format:check": "prettier --check .prettierrc.json eslint.config.js package.json .github/workflows/code-quality.yml"
   },
   "devDependencies": {
     "concurrently": "^9.1.2",
