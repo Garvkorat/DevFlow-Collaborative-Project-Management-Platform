@@ -30,14 +30,14 @@ Health: http://localhost:5000/api/health
 The repository uses a shared ESLint flat configuration and Prettier configuration for the client
 and server workspaces. Run these commands from the repository root:
 
-| Command | Purpose |
-| --- | --- |
-| `npm run lint` | Check JavaScript and JSX files with ESLint |
-| `npm run lint:fix` | Automatically fix supported ESLint issues |
-| `npm run format` | Format supported files with Prettier |
+| Command                | Purpose                                                           |
+| ---------------------- | ----------------------------------------------------------------- |
+| `npm run lint`         | Check JavaScript and JSX files with ESLint                        |
+| `npm run lint:fix`     | Automatically fix supported ESLint issues                         |
+| `npm run format`       | Format supported files with Prettier                              |
 | `npm run format:check` | Check tooling configuration, documentation and QA test formatting |
-| `npm run build` | Build the client and run the server syntax check |
-| `npm test` | Run available workspace tests |
+| `npm run build`        | Build the client and run the server syntax check                  |
+| `npm test`             | Run available workspace tests                                     |
 
 The formatting check explicitly covers the configuration, documentation and test files maintained
 by this tooling foundation. ESLint checks JavaScript and JSX files throughout the repository.
