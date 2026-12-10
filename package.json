@@ -16,7 +16,7 @@
     "lint": "eslint .",
     "lint:fix": "eslint . --fix",
     "format": "prettier . --write",
-    "format:check": "prettier --check .prettierrc.json eslint.config.js package.json .github/workflows/code-quality.yml"
+    "format:check": "prettier --check .prettierrc.json eslint.config.js package.json README.md CONTRIBUTING.md .github/workflows/code-quality.yml server/test/health.test.js"
   },
   "devDependencies": {
     "concurrently": "^9.1.2",
