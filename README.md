@@ -22,6 +22,24 @@ Frontend: http://localhost:5173
 API: http://localhost:5000/api  
 Health: http://localhost:5000/api/health
 
+## Code quality
+
+The repository uses one shared ESLint flat configuration and Prettier configuration for the
+client and server workspaces. Run these commands from the repository root:
+
+| Command | Purpose |
+| --- | --- |
+| `npm run lint` | Check JavaScript and JSX files with ESLint |
+| `npm run lint:fix` | Automatically fix supported ESLint issues |
+| `npm run format` | Format supported files with Prettier |
+| `npm run format:check` | Check formatting without changing files |
+| `npm run build` | Build the client and run the server syntax check |
+| `npm test` | Run available workspace tests |
+
+Run `npm install` after pulling changes so the root development tools are installed.
+Generated output, dependencies, coverage reports and Prisma migrations are excluded from
+formatting/linting where appropriate.
+
 ## Student contribution
 Read [CONTRIBUTING.md](CONTRIBUTING.md), choose an open issue, wait for assignment, create a feature branch, and submit a pull request referencing the issue. Do not work on an issue assigned to another student.
 
